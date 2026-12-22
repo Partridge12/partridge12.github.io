@@ -27,3 +27,5 @@ A curated master index covering 59 specialized web tools, calculators, and softw
 - **[Student Loan Refinance Savings & Payment Calculator](https://studentloanrefinance.co/)** — Free interactive student loan refinance savings and monthly payment calculator with side-by-side lender comparisons and rate guides for borrowers.
 
 - **[Student Credit Cards Rewards & Credit-Builder Calculator](https://studentcreditcards.co/)** — Free interactive student credit card rewards and credit-builder calculator with side-by-side comparisons of student cash-back, no-annual-fee, and starter credit cards.
+
+- **[Compare Car Insurance Side by Side — Savings & Deductible Calculator](https://comparecarinsurance.app/)** — Compare US car insurance carriers side by side with an interactive savings & deductible calculator, carrier comparison matrix, and state coverage guides.
