@@ -15,3 +15,7 @@ A curated master index covering 59 specialized web tools, calculators, and softw
 - [Uplift Sales](https://upliftsales.com.au/) — Specialist outsourced B2B SDR & lead generation agency in Australia.
 
 - **[Term Life Insurance Calculator & Rate Comparison Guide](https://termlifeinsurance.dev/)** — Free interactive term life insurance rate and DIME coverage-needs calculators, age and term comparison tools, and side-by-side policy guides.
+
+- **[Background Check Estimator & Screening Comparison Guide](https://backgroundcheck.dev/)** — Free interactive FCRA, cost, and turnaround estimator for background checks, with side-by-side comparisons of consumer people-search and B2B employment screening services plus compliance guides.
+
+- **[Business Credit Cards Rewards Calculator & Comparison Guide](https://businesscreditcards.dev/)** — Free interactive business credit card rewards and cash-back calculator with side-by-side comparisons and reviews for LLCs, startups, travel rewards, 0% APR offers, and corporate cards.
