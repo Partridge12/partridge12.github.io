@@ -19,3 +19,11 @@ A curated master index covering 59 specialized web tools, calculators, and softw
 - **[Background Check Estimator & Screening Comparison Guide](https://backgroundcheck.dev/)** — Free interactive FCRA, cost, and turnaround estimator for background checks, with side-by-side comparisons of consumer people-search and B2B employment screening services plus compliance guides.
 
 - **[Business Credit Cards Rewards Calculator & Comparison Guide](https://businesscreditcards.dev/)** — Free interactive business credit card rewards and cash-back calculator with side-by-side comparisons and reviews for LLCs, startups, travel rewards, 0% APR offers, and corporate cards.
+
+- **[General Liability Insurance Cost Estimator & Coverage Guide](https://generalliabilityinsurance.co/)** — Free interactive B2B general liability insurance cost estimator and coverage comparison hub helping small businesses estimate policy pricing and compare business liability options.
+
+- **[Commercial Auto & Fleet Insurance Rate Estimator](https://commercialautoinsurance.co/)** — Free interactive commercial auto and fleet insurance rate estimator with coverage guides and policy comparisons for business vehicles, trucks, and commercial fleets.
+
+- **[Student Loan Refinance Savings & Payment Calculator](https://studentloanrefinance.co/)** — Free interactive student loan refinance savings and monthly payment calculator with side-by-side lender comparisons and rate guides for borrowers.
+
+- **[Student Credit Cards Rewards & Credit-Builder Calculator](https://studentcreditcards.co/)** — Free interactive student credit card rewards and credit-builder calculator with side-by-side comparisons of student cash-back, no-annual-fee, and starter credit cards.
