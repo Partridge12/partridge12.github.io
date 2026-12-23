@@ -29,3 +29,9 @@ A curated master index covering 59 specialized web tools, calculators, and softw
 - **[Student Credit Cards Rewards & Credit-Builder Calculator](https://studentcreditcards.co/)** — Free interactive student credit card rewards and credit-builder calculator with side-by-side comparisons of student cash-back, no-annual-fee, and starter credit cards.
 
 - **[Compare Car Insurance Side by Side — Savings & Deductible Calculator](https://comparecarinsurance.app/)** — Compare US car insurance carriers side by side with an interactive savings & deductible calculator, carrier comparison matrix, and state coverage guides.
+
+- **[MCPServers.sh — A Curated Directory of the Best MCP Servers](https://mcpservers.sh/)** — A curated directory of the best Model Context Protocol (MCP) servers, organized by category, auth type, and client compatibility, with guides for picking the right server.
+
+- **[AIModels.sh — AI Models Directory, Pricing & Comparisons](https://aimodels.sh/)** — Comprehensive directory of text, coding, image, video, audio, and reasoning AI models with pricing per 1M tokens, context windows, release dates, and side-by-side comparisons.
+
+- **[BestAITools.sh — Curated Directory of the Best AI Tools](https://bestaitools.sh/)** — Curated directory of AI tools organized by use case, including video, marketing, coding, SEO, and writing, plus practical guides for choosing tools.
