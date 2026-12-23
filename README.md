@@ -35,3 +35,4 @@ A curated master index covering 59 specialized web tools, calculators, and softw
 - **[AIModels.sh — AI Models Directory, Pricing & Comparisons](https://aimodels.sh/)** — Comprehensive directory of text, coding, image, video, audio, and reasoning AI models with pricing per 1M tokens, context windows, release dates, and side-by-side comparisons.
 
 - **[BestAITools.sh — Curated Directory of the Best AI Tools](https://bestaitools.sh/)** — Curated directory of AI tools organized by use case, including video, marketing, coding, SEO, and writing, plus practical guides for choosing tools.
+- **[aisearch.sh — AI Search Engines & Web Search APIs for Agents Directory](https://aisearch.sh/)** — Curated directory of AI search engines, developer web-search and crawl APIs for LLM agents, and RAG search and retrieval engines, with pricing per 1,000 queries, free tiers, head-to-head comparisons, and guides.
