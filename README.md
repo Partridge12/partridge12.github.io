@@ -36,3 +36,4 @@ A curated master index covering 59 specialized web tools, calculators, and softw
 
 - **[BestAITools.sh — Curated Directory of the Best AI Tools](https://bestaitools.sh/)** — Curated directory of AI tools organized by use case, including video, marketing, coding, SEO, and writing, plus practical guides for choosing tools.
 - **[aisearch.sh — AI Search Engines & Web Search APIs for Agents Directory](https://aisearch.sh/)** — Curated directory of AI search engines, developer web-search and crawl APIs for LLM agents, and RAG search and retrieval engines, with pricing per 1,000 queries, free tiers, head-to-head comparisons, and guides.
+- **[codeai.sh — Curated Directory of AI Coding Tools, Coding Agents & AI IDEs](https://codeai.sh/)** — Curated directory of AI coding tools: terminal coding agents, AI IDEs, IDE extensions, cloud coding agents, and AI code review tools, with pricing, supported models, licensing, head-to-head comparisons, and guides.
