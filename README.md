@@ -29,6 +29,9 @@ A curated master index covering 59 specialized web tools, calculators, and softw
 - **[Student Credit Cards Rewards & Credit-Builder Calculator](https://studentcreditcards.co/)** — Free interactive student credit card rewards and credit-builder calculator with side-by-side comparisons of student cash-back, no-annual-fee, and starter credit cards.
 
 - **[Compare Car Insurance Side by Side — Savings & Deductible Calculator](https://comparecarinsurance.app/)** — Compare US car insurance carriers side by side with an interactive savings & deductible calculator, carrier comparison matrix, and state coverage guides.
+- **[Best High-Yield Savings Accounts (December 2026) — Compare 22 US APYs](https://highyieldsavingsaccount.co/)** — Compare December 2026 US high-yield savings accounts, filter by $0 minimum, joint accounts, and FDIC coverage, and model earnings with an interactive APY compound calculator, 22 bank reviews, and 22 head-to-head comparisons.
+- **[SilverPrices.app — Silver Spot Price Charts, Gold/Silver Ratio & Melt Calculators](https://silverprices.app/)** — Track the XAG/USD silver spot price with interactive 1M, 1Y, 5Y, and all-time charts, the Gold-to-Silver Ratio, purity melt, weight, and coin calculators, and 16 bullion comparisons.
+- **[Gold Price Today (XAU/USD), Historical Charts & Melt Calculators](https://goldprices.dev/)** — Track the XAU/USD gold spot price with interactive 1M, 1Y, 5Y, and all-time charts, 50-day and 200-day moving averages, the Gold-to-Silver Ratio, karat, weight, and coin melt calculators, and 16 comparisons.
 
 - **[MCPServers.sh — A Curated Directory of the Best MCP Servers](https://mcpservers.sh/)** — A curated directory of the best Model Context Protocol (MCP) servers, organized by category, auth type, and client compatibility, with guides for picking the right server.
 
