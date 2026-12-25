@@ -14,6 +14,8 @@ A curated master index covering 59 specialized web tools, calculators, and softw
 
 - [Uplift Sales](https://upliftsales.com.au/) — Specialist outsourced B2B SDR & lead generation agency in Australia.
 
+- **[RankHound — SEO Automation Software](https://rankhound.ai/)** — SEO automation software built on your Google Search Console data: finds winnable keywords, writes articles in your voice, tracks weekly rankings and AI visibility, and publishes once you approve.
+
 - **[Term Life Insurance Calculator & Rate Comparison Guide](https://termlifeinsurance.dev/)** — Free interactive term life insurance rate and DIME coverage-needs calculators, age and term comparison tools, and side-by-side policy guides.
 
 - **[Background Check Estimator & Screening Comparison Guide](https://backgroundcheck.dev/)** — Free interactive FCRA, cost, and turnaround estimator for background checks, with side-by-side comparisons of consumer people-search and B2B employment screening services plus compliance guides.
